@@ -83,3 +83,4 @@
 2025-03-23 01:00:02 stabilize build
 2025-07-10 04:31:08 update docs with examples
 2025-08-31 08:18:24 patch memory leak
+2025-11-15 19:32:54 change configuration
